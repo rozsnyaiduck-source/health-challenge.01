@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Program | 30 Napos Szervoptimalizáló Kihívás</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="app-bg">
+    <div class="app-container">
+        <header class="app-header">
+            <h1>30 Napos Kihívás</h1>
+            <div class="progress-container">
+                <div class="progress-bar-bg">
+                    <div id="main-progress-bar" class="progress-bar-fill"></div>
+                </div>
+                <p class="progress-text">Nap <span id="days-completed">0</span> / 30</p>
+            </div>
+            <div class="gamification-header">
+                <div class="streak">🔥 Streak: <span id="streak-counter">0</span> nap</div>
+            </div>
+            <div class="badges-container" id="badges-container">
+                </div>
+        </header>
+
+        <main class="grid-container" id="day-grid">
+            </main>
+    </div>
+
+    <div id="day-modal" class="modal hidden">
+        <div class="modal-content card">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <div class="day-badge" id="modal-day-number">Nap X</div>
+            <h2 id="modal-organ">Szerv</h2>
+            <h3 class="food-title" id="modal-food">Étel</h3>
+            
+            <div class="science-box">
+                <p id="modal-science">Tudományos magyarázat</p>
+            </div>
+            
+            <div class="challenge-box">
+                <p id="modal-challenge">Napi kihívás</p>
+            </div>
+            
+            <button id="complete-btn" class="btn success-btn w-100 mt-2">Teljesítettem</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
